@@ -144,7 +144,7 @@
     <!-- Left-side crisp typography -->
     <g transform="translate(76, 146)">
       <text x="0" y="-34" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#ff9ec7" letter-spacing="2.2">✦ HELLO, SENPAI! (｡•̀ᴗ-)✧</text>
-      <text x="0" y="20" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">nexqr2-create</text>
+      <text x="0" y="20" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="60" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">lofora0</text>
       <text x="0" y="58" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="17" fill="#cbd5e1">arch linux  •  ai &amp; mcp bots  •  extensions  •  kernel fixes</text>
     </g>
 

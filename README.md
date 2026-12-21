@@ -3,9 +3,9 @@
 <!-- Custom Anime Sakura Banner -->
 <img src="./assets/banner.svg" width="100%" alt="anime sakura coding banner" />
 
-<h1>✦ nexqr2-create ✦</h1>
+<h1>✦ lofora0 ✦</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=FF9EC7&center=true&vCenter=true&width=640&lines=%E2%9C%A7+welcome+to+my+cozy+corner+of+github+%28%EF%BD%A1%E2%80%A2%CC%80%E1%B4%97-%29%E2%9C%A7;%E2%9C%A7+arch+linux+%E2%80%A2+ai+%26+mcp+bots+%E2%80%A2+extensions+%E2%9C%A7;%E2%9C%A7+fixing+kernel+drivers+at+3am+with+tea+%E2%99%A1)](https://github.com/nexqr2-create)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=FF9EC7&center=true&vCenter=true&width=640&lines=%E2%9C%A7+welcome+to+my+cozy+corner+of+github+%28%EF%BD%A1%E2%80%A2%CC%80%E1%B4%97-%29%E2%9C%A7;%E2%9C%A7+arch+linux+%E2%80%A2+ai+%26+mcp+bots+%E2%80%A2+extensions+%E2%9C%A7;%E2%9C%A7+fixing+kernel+drivers+at+3am+with+tea+%E2%99%A1)](https://github.com/lofora0)
 
 <p>
   <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white&labelColor=1e1b4b&color=93c5fd" alt="Arch Linux"/>
@@ -33,14 +33,14 @@
 <table>
   <tr>
     <td>
-      <a href="https://github.com/nexqr2-create/rtl8852au-kernel7-patch">
+      <a href="https://github.com/lofora0/rtl8852au-kernel7-patch">
         <strong>🌸 RTL8852AU / RTL8852A — Linux Kernel 7.x Patch</strong>
       </a>
       <br/>
       <sub>Fixes Realtek <code>RTL8852AU</code> (<code>1.15.0.1</code>) USB Wi-Fi 6 adapters on Linux <code>7.0+ / 7.2 / 7.3+</code> (includes USB ID <code>2c4e:0124</code> for Mercusys AX1800)</sub>
     </td>
     <td align="center" width="140">
-      <a href="https://github.com/nexqr2-create/rtl8852au-kernel7-patch">
+      <a href="https://github.com/lofora0/rtl8852au-kernel7-patch">
         <img src="https://img.shields.io/badge/Open_Repo-ff9ec7?style=flat-square&logo=github&logoColor=1e1b4b" alt="Open Repo"/>
       </a>
     </td>
@@ -60,14 +60,14 @@
 ### ✨ GitHub Stats `♡`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nexqr2-create&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff9ec7&icon_color=c4b5fd&text_color=f1f5f9&border_radius=12" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nexqr2-create&layout=compact&hide_border=true&bg_color=0d1117&title_color=c4b5fd&text_color=f1f5f9&border_radius=12" alt="Top Languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lofora0&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff9ec7&icon_color=c4b5fd&text_color=f1f5f9&border_radius=12" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lofora0&layout=compact&hide_border=true&bg_color=0d1117&title_color=c4b5fd&text_color=f1f5f9&border_radius=12" alt="Top Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nexqr2-create&hide_border=true&background=0d1117&stroke=c4b5fd&ring=ff9ec7&fire=ff9ec7&currStreakLabel=c4b5fd&sideLabels=f1f5f9&currStreakNum=ff9ec7&sideNums=93c5fd&dates=94a3b8&border_radius=12" alt="Streak Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lofora0&hide_border=true&background=0d1117&stroke=c4b5fd&ring=ff9ec7&fire=ff9ec7&currStreakLabel=c4b5fd&sideLabels=f1f5f9&currStreakNum=ff9ec7&sideNums=93c5fd&dates=94a3b8&border_radius=12" alt="Streak Stats"/>
 </div>
 
 <br/>

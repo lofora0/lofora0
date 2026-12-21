@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#3b1d4a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#ff9ec7" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#c4b5fd" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fff7fb"/>
+      <stop offset="65%" stop-color="#ffd6e7"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff9ec7"/>
+      <stop offset="50%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="catBody" x1="0" y1="300" x2="0" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff7fb"/>
+      <stop offset="100%" stop-color="#f2d5e7"/>
+    </linearGradient>
+    <linearGradient id="hp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff85b8"/>
+      <stop offset="100%" stop-color="#b49cf7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="512" cy="480" r="460" fill="url(#halo)"/>
+
+  <!-- Stars -->
+  <g fill="#fff5fa">
+    <circle cx="170" cy="210" r="5" opacity="0.9"/>
+    <circle cx="265" cy="145" r="3.5" opacity="0.7"/>
+    <circle cx="810" cy="180" r="5.5" opacity="0.9"/>
+    <circle cx="880" cy="310" r="3.5" opacity="0.65"/>
+    <circle cx="145" cy="520" r="4" opacity="0.75"/>
+    <circle cx="865" cy="640" r="4.5" opacity="0.8"/>
+    <circle cx="230" cy="790" r="3.5" opacity="0.6"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M210 310 l9 24 24 9-24 9-9 24-9-24-24-9 24-9z" fill="#ff9ec7" opacity="0.9"/>
+  <path d="M800 410 l8 21 21 8-21 8-8 21-8-21-21-8 21-8z" fill="#93c5fd" opacity="0.9"/>
+  <path d="M740 760 l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#ffd6e7" opacity="0.85"/>
+
+  <!-- Big glowing crescent behind the cat -->
+  <g transform="translate(512, 470)">
+    <circle cx="0" cy="0" r="295" fill="url(#moon)" opacity="0.95"/>
+    <circle cx="72" cy="-58" r="250" fill="#1e1b4b"/>
+  </g>
+
+  <!-- Subtle outer neon ring -->
+  <circle cx="512" cy="512" r="446" stroke="url(#ring)" stroke-width="10" opacity="0.7"/>
+
+  <!-- Sakura petals -->
+  <g fill="#ff9ec7" opacity="0.9">
+    <ellipse cx="260" cy="650" rx="22" ry="11" transform="rotate(-32 260 650)"/>
+    <ellipse cx="775" cy="285" rx="20" ry="10" fill="#ffd6e7" transform="rotate(28 775 285)"/>
+    <ellipse cx="765" cy="610" rx="18" ry="9" fill="#c4b5fd" transform="rotate(-18 765 610)"/>
+    <ellipse cx="320" cy="250" rx="16" ry="8" transform="rotate(42 320 250)"/>
+  </g>
+
+  <!-- Cute chibi white neko with pastel pink headphones -->
+  <g transform="translate(512, 575)">
+    <!-- Headphones band -->
+    <path d="M-210 -45 C-210 -240 210 -240 210 -45" stroke="url(#hp)" stroke-width="34" stroke-linecap="round" fill="none"/>
+
+    <!-- Ears -->
+    <polygon points="-168,-115 -142,-282 -36,-178" fill="url(#catBody)"/>
+    <polygon points="-145,-138 -132,-248 -58,-178" fill="#ff9ec7"/>
+    <polygon points="168,-115 142,-282 36,-178" fill="url(#catBody)"/>
+    <polygon points="145,-138 132,-248 58,-178" fill="#ff9ec7"/>
+
+    <!-- Head -->
+    <ellipse cx="0" cy="-28" rx="192" ry="164" fill="url(#catBody)"/>
+
+    <!-- Little tuft of hair / bangs -->
+    <path d="M-40 -178 Q0 -122 36 -178" fill="#f7e2ee"/>
+
+    <!-- Headphones earcups -->
+    <rect x="-240" y="-92" width="70" height="128" rx="34" fill="url(#hp)"/>
+    <rect x="-218" y="-66" width="26" height="76" rx="13" fill="#fff0f6" opacity="0.7"/>
+    <rect x="170" y="-92" width="70" height="128" rx="34" fill="url(#hp)"/>
+    <rect x="192" y="-66" width="26" height="76" rx="13" fill="#fff0f6" opacity="0.7"/>
+
+    <!-- Blush cheeks -->
+    <ellipse cx="-102" cy="18" rx="36" ry="20" fill="#ff9ec7" opacity="0.58"/>
+    <ellipse cx="102" cy="18" rx="36" ry="20" fill="#ff9ec7" opacity="0.58"/>
+
+    <!-- Cozy smiling eyes -->
+    <path d="M-108 -18 Q-76 -52 -44 -18" stroke="#2e1d3b" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M44 -18 Q76 -52 108 -18" stroke="#2e1d3b" stroke-width="14" stroke-linecap="round" fill="none"/>
+
+    <!-- Tiny cat mouth -->
+    <path d="M-24 22 Q-12 40 0 24 Q12 40 24 22" stroke="#2e1d3b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="0" cy="12" r="7" fill="#ff85b8"/>
+
+    <!-- Body / hoodie collar -->
+    <path d="M-168 122 C-152 215 -110 268 0 268 C110 268 152 215 168 122 C110 154 -110 154 -168 122 Z" fill="#1f1b4b"/>
+    <path d="M-142 128 C-95 162 95 162 142 128" stroke="#c4b5fd" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.8"/>
+
+    <!-- Tiny blossom on headphone -->
+    <g transform="translate(-180, -110)">
+      <circle cx="0" cy="-14" r="12" fill="#ffd6e7"/>
+      <circle cx="13" cy="-4" r="12" fill="#ffd6e7"/>
+      <circle cx="8" cy="11" r="12" fill="#ffd6e7"/>
+      <circle cx="-8" cy="11" r="12" fill="#ffd6e7"/>
+      <circle cx="-13" cy="-4" r="12" fill="#ffd6e7"/>
+      <circle cx="0" cy="0" r="8" fill="#ff85b8"/>
+    </g>
+  </g>
+</svg>
