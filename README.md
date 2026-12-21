@@ -33,15 +33,15 @@
 <table>
   <tr>
     <td>
-      <a href="https://gist.github.com/nexqr2-create/1b3d68938cbacc43afa75fd9ecec95ef">
+      <a href="https://github.com/nexqr2-create/rtl8852au-kernel7-patch">
         <strong>🌸 RTL8852AU / RTL8852A — Linux Kernel 7.x Patch</strong>
       </a>
       <br/>
       <sub>Fixes Realtek <code>RTL8852AU</code> (<code>1.15.0.1</code>) USB Wi-Fi 6 adapters on Linux <code>7.0+ / 7.2 / 7.3+</code> (includes USB ID <code>2c4e:0124</code> for Mercusys AX1800)</sub>
     </td>
     <td align="center" width="140">
-      <a href="https://gist.github.com/nexqr2-create/1b3d68938cbacc43afa75fd9ecec95ef">
-        <img src="https://img.shields.io/badge/Open_Gist-ff9ec7?style=flat-square&logo=github&logoColor=1e1b4b" alt="Open Gist"/>
+      <a href="https://github.com/nexqr2-create/rtl8852au-kernel7-patch">
+        <img src="https://img.shields.io/badge/Open_Repo-ff9ec7?style=flat-square&logo=github&logoColor=1e1b4b" alt="Open Repo"/>
       </a>
     </td>
   </tr>
